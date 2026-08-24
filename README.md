@@ -14,7 +14,3 @@ ai-coding-interview/
 ## Install
 
 Install the `ai-coding-interview/` directory into your agent's skill directory, following that agent's skill installation conventions. `SKILL.md` is the entry point.
-
-## Validate
-
-Check that the directory contains `SKILL.md` with valid frontmatter (`name`, `description`) and that all referenced files exist.
