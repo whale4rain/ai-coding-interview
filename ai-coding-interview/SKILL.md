@@ -15,7 +15,7 @@ Treat the README as the only specification source. Read and restate requirements
 ## 2. Tech Choice and Modules
 
 - Choose the simplest stack the README allows that you know well; otherwise use the standard library or one lightweight framework.
-- Split work into 2-4 modules around the README's minimal closed loop: entry point, core logic, persistence/output; keep TUI/CLI state machines separate from rendering.
+- Split work into 4-8 small modules around the README's minimal closed loop: entry point, core logic, persistence/output; keep TUI/CLI state machines separate from rendering. Adjust the count to the task rather than forcing a fixed template.
 - Define data models, interfaces, and state transitions before implementing.
 
 ## 3. Implement Module by Module

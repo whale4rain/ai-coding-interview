@@ -1,6 +1,6 @@
 # ai-coding-interview
 
-An agent skill for AI coding interview and take-home tasks. It treats the provided README as the only spec, keeps the solution to 2-4 small modules, tests continuously, and checks every deliverable before submission.
+An agent skill for AI coding interview and take-home tasks. It treats the provided README as the only spec, typically keeps the solution to 4-8 small modules, tests continuously, and checks every deliverable before submission.
 
 ## Structure
 
