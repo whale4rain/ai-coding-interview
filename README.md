@@ -1,6 +1,6 @@
 # ai-coding-interview
 
-A Codex skill for AI coding interview and take-home tasks. It treats the provided README as the only spec, keeps the solution to 2-4 small modules, tests continuously, and checks every deliverable before submission.
+An agent skill for AI coding interview and take-home tasks. It treats the provided README as the only spec, keeps the solution to 2-4 small modules, tests continuously, and checks every deliverable before submission.
 
 ## Structure
 
@@ -13,13 +13,8 @@ ai-coding-interview/
 
 ## Install
 
-```bash
-python "$CODEX_HOME/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
-  --repo <owner>/<repo> --path ai-coding-interview
-```
+Install the `ai-coding-interview/` directory into your agent's skill directory, following that agent's skill installation conventions. `SKILL.md` is the entry point.
 
 ## Validate
 
-```bash
-python "$CODEX_HOME/skills/.system/skill-creator/scripts/quick_validate.py" ai-coding-interview
-```
+Check that the directory contains `SKILL.md` with valid frontmatter (`name`, `description`) and that all referenced files exist.
