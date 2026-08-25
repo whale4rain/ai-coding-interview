@@ -12,6 +12,14 @@ Treat the README as the only specification source. Read and restate requirements
 - List hard requirements, forbidden choices, deliverables, run commands, and scoring points; separate must-haves from stretch goals.
 - Keep exact field, enum, status, endpoint, and naming from the README; do not invent replacements.
 
+## Type Notes
+
+Read only the note that matches the task; do not read all of them.
+
+- Backend/API tasks: read [references/backend-api.md](references/backend-api.md).
+- TUI/CLI tasks: read [references/tui-cli.md](references/tui-cli.md).
+- Data/pipeline tasks: read [references/data-pipeline.md](references/data-pipeline.md).
+
 ## 2. Tech Choice and Modules
 
 - Choose the simplest stack the README allows that you know well; otherwise use the standard library or one lightweight framework.

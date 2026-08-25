@@ -7,6 +7,7 @@ An agent skill for AI coding interview and take-home tasks. It treats the provid
 ```text
 ai-coding-interview/
 |-- SKILL.md         Required skill instructions
+|-- references/      Type-specific notes (backend, TUI/CLI, data)
 `-- agents/
     `-- openai.yaml UI metadata
 ```
