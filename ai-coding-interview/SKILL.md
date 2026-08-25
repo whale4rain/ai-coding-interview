@@ -14,7 +14,7 @@ Treat the README as the only specification source. Read and restate requirements
 
 ## Type Notes
 
-Read only the note that matches the task; do not read all of them.
+Read a note only when the task clearly matches that type; otherwise skip this section. Never read all notes.
 
 - Backend/API tasks: read [references/backend-api.md](references/backend-api.md).
 - TUI/CLI tasks: read [references/tui-cli.md](references/tui-cli.md).
